@@ -42,6 +42,9 @@ ranma.option("agents.ask", {
 })
 
 local OWNER = "agents"
+-- Declared, so a title row can place this badge by name (badge:agents); a
+-- ranma without it shows it at `badges` as ever.
+if ranma.has and ranma.has("badge_owner") then ranma.badge_owner(OWNER) end
 
 -- id -> { peer = the last ai peers entry, state = "busy" | "idle" | "running",
 --         needs = true while it waits for you, since = os.time() of the change }

@@ -45,6 +45,14 @@ plugin stays quiet.
 ranma's plugin API: https://github.com/masshirodev/ranma/blob/main/doc/CONFIG.md.
 ```
 
+## Where the badge goes
+
+The badge's owner is `agents`. ranma shows it with every other plugin's
+badge, wherever `ranma.titlebar` lists `badges`. To put it somewhere of its
+own, name it: `ranma.titlebar { left = { "title", "badge:agents" }, right = { "badges" } }`.
+That needs a ranma with `ranma.has("badge_owner")`; on an older one the badge
+stays with the others.
+
 ## Options
 
 In ranma's settings panel under `agents`, or with hako's `opts` (`{ "masshirodev/agents.ranma", opts = { ... } }`), or `ranma.set { agents = { ... } }`.
